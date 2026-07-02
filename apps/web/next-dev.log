@@ -1,0 +1,37 @@
+
+> nyaysetu-platform@ dev:web C:\Users\moury\Coding\Projects\Turn2Law -Clone
+> pnpm --filter @nyaysetu/web dev
+
+
+> @nyaysetu/web@ dev C:\Users\moury\Coding\Projects\Turn2Law -Clone\apps\web
+> next dev
+
+  ▲ Next.js 15.0.0
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 6.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 17.3s (587 modules)
+ GET / 200 in 18411ms
+ ○ Compiling /lawgpt ...
+ ✓ Compiled /lawgpt in 1352ms (575 modules)
+ GET /lawgpt 200 in 1573ms
+ ○ Compiling /signup ...
+ ✓ Compiled /signup in 878ms (577 modules)
+ GET /signup 200 in 1037ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 794ms (579 modules)
+ GET /login 200 in 901ms
+ ○ Compiling /services ...
+ ✓ Compiled /services in 835ms (582 modules)
+ GET /services 200 in 963ms
+ ○ Compiling /documents ...
+ ✓ Compiled /documents in 981ms (584 modules)
+ GET /documents 200 in 1109ms
+ GET /documents 200 in 58ms
+ ○ Compiling /legal-navigator ...
+ ✓ Compiled /legal-navigator in 955ms (586 modules)
+ GET /legal-navigator 200 in 1055ms
+ GET /lawgpt 200 in 48ms
+ ELIFECYCLE  Command failed with exit code 3221225786.

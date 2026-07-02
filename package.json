@@ -1,0 +1,13 @@
+{
+  "name": "nyaysetu-platform",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "pnpm --filter @nyaysetu/web dev",
+    "dev:api": "uvicorn app.main:app --reload --app-dir apps/api",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  }
+}

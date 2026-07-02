@@ -1,0 +1,9 @@
+INFO:     127.0.0.1:50488 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55405 - "POST /api/v1/navigator/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "POST /api/v1/cases HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49690 - "POST /api/v1/chat/threads/zx98oxp7/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57710 - "POST /api/v1/chat/threads/zx98oxp7/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54213 - "GET /files/nda-9832c3cda5814da2831458bd001e0c87.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51303 - "POST /api/v1/chat/threads/zx98oxp7/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57785 - "GET /files/nda-25434f3794ea4a2aaf75d04439342dbe.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62647 - "GET /files/nda-25434f3794ea4a2aaf75d04439342dbe.pdf HTTP/1.1" 304 Not Modified

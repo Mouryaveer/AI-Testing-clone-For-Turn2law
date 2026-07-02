@@ -1,0 +1,52 @@
+INFO:     Started server process [20184]
+INFO:     Waiting for application startup.
+2026-07-02 23:42:48,876 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:42:50,941 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:42:53,300 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:42:55,502 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:42:57,873 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:43:00,346 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:43:02,353 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:43:04,383 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:43:04,420 INFO app.main {"event": "database_seeded_successfully"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-07-02 23:43:05,695 INFO app.main {"event": "request_completed", "method": "GET", "path": "/health", "status_code": 200, "duration_ms": 3.85}
+2026-07-02 23:45:59,050 INFO app.main {"event": "request_completed", "method": "POST", "path": "/api/v1/navigator/analyze", "status_code": 200, "duration_ms": 47.71}
+2026-07-02 23:46:20,225 INFO app.main {"event": "request_completed", "method": "POST", "path": "/api/v1/cases", "status_code": 200, "duration_ms": 600.68}
+2026-07-02 23:51:32,960 INFO app.services.chat_flow_service {"event": "request_received", "thread_id": "c08e1b70-7528-5ba4-8207-504070a89b1f", "user_id": "f97d6acc-1e41-405c-98b4-2a240095a11a"}
+2026-07-02 23:51:33,025 INFO app.services.agent_service {"event": "agent_triggered", "thread_id": "c08e1b70-7528-5ba4-8207-504070a89b1f", "message_count": 1}
+2026-07-02 23:51:35,910 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-07-02 23:51:37,995 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-07-02 23:51:38,041 INFO app.agents.nodes.intent {"event": "intent_detected", "source": "gemini", "intent": "document_generation", "document_type": "Non-Disclosure Agreement", "case_category": "N/A", "action": "draft", "confidence": 0.95}
+2026-07-02 23:51:38,045 INFO app.agents.nodes.retrieval {"event": "rag_node_triggered", "query": "Draft an NDA for a startup sharing product demos with an inv", "category": "N/A"}
+2026-07-02 23:51:38,057 INFO app.agents.nodes.retrieval {"event": "rag_node_completed", "chunk_count": 0}
+2026-07-02 23:51:40,311 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-07-02 23:51:43,935 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-07-02 23:51:43,942 INFO app.agents.nodes.extraction {"event": "missing_information_requested", "document_type": "Non-Disclosure Agreement", "fields": ["effective_date", "disclosing_party", "receiving_party", "permitted_use", "special_clauses"]}
+2026-07-02 23:51:43,972 INFO app.main {"event": "request_completed", "method": "POST", "path": "/api/v1/chat/threads/zx98oxp7/messages", "status_code": 200, "duration_ms": 11387.38}
+2026-07-02 23:53:08,836 INFO app.services.chat_flow_service {"event": "request_received", "thread_id": "c08e1b70-7528-5ba4-8207-504070a89b1f", "user_id": "f97d6acc-1e41-405c-98b4-2a240095a11a"}
+2026-07-02 23:53:08,883 INFO app.services.agent_service {"event": "agent_triggered", "thread_id": "c08e1b70-7528-5ba4-8207-504070a89b1f", "message_count": 3}
+2026-07-02 23:53:11,632 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-07-02 23:53:13,729 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-07-02 23:53:13,743 INFO app.agents.nodes.intent {"event": "intent_detected", "source": "gemini", "intent": "document_generation", "document_type": "Non-Disclosure Agreement", "case_category": null, "action": "draft", "confidence": 0.9}
+2026-07-02 23:53:13,747 INFO app.agents.nodes.retrieval {"event": "rag_node_triggered", "query": "Effective Date: 24-04-2026\nDisclosing Party: Acme Private Li", "category": null}
+2026-07-02 23:53:16,297 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-07-02 23:53:16,330 INFO app.services.retrieval_service {"event": "rag_search_vector", "query": "Effective Date: 24-04-2026\nDisclosing Party: Acme Private Li"}
+2026-07-02 23:53:16,350 INFO app.agents.nodes.retrieval {"event": "rag_node_completed", "chunk_count": 3}
+2026-07-02 23:53:18,583 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-07-02 23:53:23,508 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-07-02 23:53:23,809 INFO app.main {"event": "request_completed", "method": "POST", "path": "/api/v1/chat/threads/zx98oxp7/messages", "status_code": 200, "duration_ms": 15578.57}
+2026-07-02 23:53:27,340 INFO app.main {"event": "request_completed", "method": "GET", "path": "/files/nda-9832c3cda5814da2831458bd001e0c87.pdf", "status_code": 200, "duration_ms": 227.77}
+2026-07-02 23:56:12,760 INFO app.services.chat_flow_service {"event": "request_received", "thread_id": "c08e1b70-7528-5ba4-8207-504070a89b1f", "user_id": "f97d6acc-1e41-405c-98b4-2a240095a11a"}
+2026-07-02 23:56:12,781 INFO app.services.agent_service {"event": "agent_triggered", "thread_id": "c08e1b70-7528-5ba4-8207-504070a89b1f", "message_count": 5}
+2026-07-02 23:56:14,559 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-07-02 23:56:16,793 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-07-02 23:56:16,811 INFO app.agents.nodes.intent {"event": "intent_detected", "source": "gemini", "intent": "document_generation", "document_type": "Non-Disclosure Agreement", "case_category": "N/A", "action": "N/A", "confidence": 0.95}
+2026-07-02 23:56:16,814 INFO app.agents.nodes.retrieval {"event": "rag_node_triggered", "query": "Effective Date: 15-09-2025\nDisclosing Party: NovaTech Soluti", "category": "N/A"}
+2026-07-02 23:56:16,816 INFO app.agents.nodes.retrieval {"event": "rag_node_completed", "chunk_count": 0}
+2026-07-02 23:56:18,359 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-07-02 23:56:24,135 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-07-02 23:56:24,264 INFO app.main {"event": "request_completed", "method": "POST", "path": "/api/v1/chat/threads/zx98oxp7/messages", "status_code": 200, "duration_ms": 11860.74}
+2026-07-02 23:56:30,598 INFO app.main {"event": "request_completed", "method": "GET", "path": "/files/nda-25434f3794ea4a2aaf75d04439342dbe.pdf", "status_code": 200, "duration_ms": 4.8}
+2026-07-03 00:06:53,479 INFO app.main {"event": "request_completed", "method": "GET", "path": "/files/nda-25434f3794ea4a2aaf75d04439342dbe.pdf", "status_code": 304, "duration_ms": 132.53}

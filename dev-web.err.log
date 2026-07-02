@@ -1,0 +1,4 @@
+Error: > Couldn't find any `pages` or `app` directory. Please create one under the project root
+    at findPagesDir (C:\Users\moury\Coding\Projects\Turn2Law -Clone\node_modules\.pnpm\next@15.0.0_react-dom@19.0.0_react@19.0.0__react@19.0.0\node_modules\next\dist\lib\find-pages-dir.js:42:15)
+    at initialize (C:\Users\moury\Coding\Projects\Turn2Law -Clone\node_modules\.pnpm\next@15.0.0_react-dom@19.0.0_react@19.0.0__react@19.0.0\node_modules\next\dist\server\lib\router-server.js:80:69)
+    at async Server.<anonymous> (C:\Users\moury\Coding\Projects\Turn2Law -Clone\node_modules\.pnpm\next@15.0.0_react-dom@19.0.0_react@19.0.0__react@19.0.0\node_modules\next\dist\server\lib\start-server.js:266:36)

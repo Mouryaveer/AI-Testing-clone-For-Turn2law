@@ -1,0 +1,25 @@
+
+> nyaysetu-platform@ dev C:\Users\moury\Coding\Projects\Turn2Law -Clone
+> node scripts/dev.mjs
+
+
+> @nyaysetu/web@ dev C:\Users\moury\Coding\Projects\Turn2Law -Clone\apps\web
+> next dev
+
+  ▲ Next.js 15.0.0
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.8s
+INFO:     127.0.0.1:57103 - "GET /health HTTP/1.1" 200 OK
+ ○ Compiling /lawgpt ...
+ ✓ Compiled /lawgpt in 8.7s (597 modules)
+ GET /lawgpt 200 in 9392ms
+INFO:     127.0.0.1:57465 - "POST /api/v1/chat/threads/test-groq-thread/messages HTTP/1.1" 200 OK
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 713ms (355 modules)
+INFO:     127.0.0.1:57468 - "POST /api/v1/chat/threads/web-groq-thread/messages HTTP/1.1" 200 OK
+ POST /api/chat 200 in 1053ms
+ Terminate batch job (Y/N)? [?25h
+INFO:     127.0.0.1:58836 - "POST /api/v1/chat/threads/test-groq-thread/messages HTTP/1.1" 200 OK
