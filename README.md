@@ -1,4 +1,4 @@
-# NyaySetu
+# NyaySetu(Turn2Law-Clone)
 
 NyaySetu is a legal-tech monorepo for Indian users. It combines a Next.js frontend, a FastAPI backend, shared packages, and early AI-assisted legal workflows for document drafting, legal navigation, and guided user support.
 
